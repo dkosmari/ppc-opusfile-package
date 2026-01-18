@@ -22,6 +22,8 @@ build() {
     ./configure \
         --host=powerpc-eabi \
         --prefix="${PORTLIBS_PREFIX}" \
+        --disable-shared \
+        --enable-static \
         --enable-fixed-point \
         --disable-examples \
         --disable-doc \
